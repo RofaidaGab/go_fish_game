@@ -6,21 +6,19 @@ A fully functional two-player **Go Fish** card game built with Python and Tkinte
 
 ## 🎬 Demo
 
-> _Add a screen recording or GIF of a game in action here_
+> _Game Demo_
 >
 > ![Gameplay Demo](demo/gameplay.gif)
 >
-> _(You can record your screen and convert to GIF using [ScreenToGif](https://www.screentogif.com/) or [LICEcap](https://www.cockos.com/licecap/))_
-
 ---
 
 ## 📸 Screenshots
 
-> _Add a screenshot of the game start here_
+> _Game start_
 >
 > ![Game Start](screenshots/game_start.png)
 
-> _Add a screenshot mid-game showing pairs collected_
+> _Mid-Game_
 >
 > ![Mid Game](screenshots/mid_game.png)
 
